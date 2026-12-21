@@ -1,0 +1,247 @@
+{
+  "name": "snippets-js-docstrings",
+  "displayName": "Snippets em JavaScript Docstrings",
+  "description": "Adds docstrings like, @param to your functions, classes and more.",
+  "version": "0.0.9",
+  "publisher": "EstevamSouza",
+  "icon": "icon.png",
+  "author": {
+    "email": "estevamsouzalaureth@gmail.com",
+    "name": "Estevam Souza",
+    "url": "https://github.com/estevam5s"
+  },
+  "bugs": {
+    "url": "https://github.com/estevam5s/snippets-js-docstrings/issues"
+  },
+  "extensionKind": [
+    "ui",
+    "workspace"
+  ],
+  "license": "MIT",
+  "engines": {
+    "vscode": "^1.41.0"
+  },
+  "sponsor": {
+    "url": "https://github.com/sponsors/estevam5s"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/estevam5s/snippets-js-docstrings.git"
+  },
+  "categories": [
+    "Other"
+  ],
+  "activationEvents": [
+    "onCommand:extension.class",
+    "onCommand:extension.function",
+    "onCommand:extension.author",
+    "onCommand:extension.constantVariable",
+    "onCommand:extension.header",
+    "onCommand:extension.deprecated",
+    "onCommand:extension.generator",
+    "onCommand:extension.globalVariable",
+    "onCommand:extension.readOnly",
+    "onCommand:extension.thisKeyword",
+    "onCommand:extension.toDo",
+    "onCommand:extension.dataTypes",
+    "onCommand:extension.object",
+    "onCommand:extension.version",
+    "onCommand:extension.link"
+  ],
+  "main": "./src/extension.js",
+  "preview": false,
+  "capabilities": {
+    "virtualWorkspaces": true,
+    "untrustedWorkspaces": {
+      "supported": true
+    }
+  },
+  "homepage": "https://github.com/estevam5s/snippets-js-docstrings#readme",
+  "contributes": {
+    "commands": [
+      {
+        "command": "extension.class",
+        "title": "JSDocs: Class"
+      },
+      {
+        "command": "extension.function",
+        "title": "JSDocs: Function"
+      },
+      {
+        "command": "extension.author",
+        "title": "JSDocs: Author"
+      },
+      {
+        "command": "extension.constantVariable",
+        "title": "JSDocs: Constant variable"
+      },
+      {
+        "command": "extension.header",
+        "title": "JSDocs: Header"
+      },
+      {
+        "command": "extension.deprecated",
+        "title": "JSDocs: Deprecated item"
+      },
+      {
+        "command": "extension.generator",
+        "title": "JSDocs: Generator function"
+      },
+      {
+        "command": "extension.globalVariable",
+        "title": "JSDocs: Global variable"
+      },
+      {
+        "command": "extension.readOnly",
+        "title": "JSDocs: Read-Only item"
+      },
+      {
+        "command": "extension.thisKeyword",
+        "title": "JSDocs: this Keyword"
+      },
+      {
+        "command": "extension.toDo",
+        "title": "JSDocs: To-Do"
+      },
+      {
+        "command": "extension.dataTypes",
+        "title": "JSDocs: Data types notations"
+      },
+      {
+        "command": "extension.object",
+        "title": "JSDocs: Object"
+      },
+      {
+        "command": "extension.version",
+        "title": "JSDocs: Version"
+      },
+      {
+        "command": "extension.link",
+        "title": "JSDocs: Link"
+      },
+      {
+        "command": "extension.experimental",
+        "title": "JSDocs: Experimental"
+      },
+      {
+        "command": "extension.suppress",
+        "title": "JSDocs: Suppress"
+      },
+      {
+        "command": "extension.defaultVal",
+        "title": "JSDocs: Default value"
+      },
+      {
+        "command": "extension.summary",
+        "title": "JSDocs: Summary"
+      },
+      {
+        "command": "extension.tutorial",
+        "title": "JSDocs: Tutorial"
+      },
+      {
+        "command": "extension.inheritDoc",
+        "title": "JSDocs: InheritDoc"
+      },
+      {
+        "command": "extension.override",
+        "title": "JSDocs: Override"
+      },
+      {
+        "command": "extension.variation",
+        "title": "JSDocs: Variation"
+      },
+      {
+        "command": "extension.template",
+        "title": "JSDocs: Template"
+      },
+      {
+        "command": "extension.example",
+        "title": "JSDocs: Example"
+      },
+      {
+        "command": "extension.throws",
+        "title": "JSDocs: Throws"
+      },
+      {
+        "command": "extension.package",
+        "title": "JSDocs: Package"
+      },
+      {
+        "command": "extension.public",
+        "title": "JSDocs: Public"
+      },
+      {
+        "command": "extension.private",
+        "title": "JSDocs: Private"
+      },
+      {
+        "command": "extension.interface",
+        "title": "JSDocs: Interface"
+      },
+      {
+        "command": "extension.enumVariable",
+        "title": "JSDocs: Enum"
+      },
+      {
+        "command": "extension.mixin",
+        "title": "JSDocs: Mixin"
+      },
+      {
+        "command": "extension.namespace",
+        "title": "JSDocs: Namespace"
+      },
+      {
+        "command": "extension.typedef",
+        "title": "JSDocs: Typedef"
+      },
+      {
+        "command": "extension.callback",
+        "title": "JSDocs: Callback"
+      },
+      {
+        "command": "extension.constructor",
+        "title": "JSDocs: Constructor"
+      },
+      {
+        "command": "extension.event",
+        "title": "JSDocs: Event"
+      },
+      {
+        "command": "extension.staticSetter",
+        "title": "JSDocs: Static setter"
+      },
+      {
+        "command": "extension.staticGetter",
+        "title": "JSDocs: Static getter"
+      },
+      {
+        "command": "extension.setter",
+        "title": "JSDocs: Setter"
+      },
+      {
+        "command": "extension.method",
+        "title": "JSDocs: Method"
+      },
+      {
+        "command": "extension.asyncStaticMethod",
+        "title": "JSDocs: Async static method"
+      },
+      {
+        "command": "extension.staticMethod",
+        "title": "JSDocs: Static method"
+      }
+    ]
+  },
+  "scripts": {
+    "verificar": "node scripts/verificar.mjs",
+    "empacotar": "npx --yes @vscode/vsce@3 package"
+  },
+  "keywords": [
+    "docstrings",
+    "jsdoc",
+    "documentation",
+    "javascript",
+    "commenting"
+  ]
+}
